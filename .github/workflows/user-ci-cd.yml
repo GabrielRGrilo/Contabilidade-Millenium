@@ -1,0 +1,40 @@
+name: User CI/CD
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'codigo-fonte/user/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Navigate to backend directory
+        run: cd codigo-fonte/user
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
+
+      - name: Deploy to VPN
+        uses: appleboy/ssh-action@v0.1.10
+        with:
+          host: ${{ secrets.VPN_HOST }}
+          username: ${{ secrets.VPN_USER }} # Ensure you have this secret set in GitHub
+          key: ${{ secrets.VPN_KEY }} # Ensure you have this secret set in GitHub
+          script: |
+            cd /var/www/user
+            pm2 stop user
+            git pull origin main
+            npm install
+            npm run build
+            pm2 start user
+            sudo systemctl restart nginx

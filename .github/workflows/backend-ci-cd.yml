@@ -1,0 +1,39 @@
+name: Backend CI/CD
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'codigo-fonte/backend/**'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: Navigate to backend directory
+        run: cd codigo-fonte/backend
+
+      - name: Install dependencies
+        run: npm install
+
+      - name: Run tests
+        run: npm test
+
+      - name: Deploy to VPN
+        uses: appleboy/ssh-action@v0.1.10
+        with:
+          host: ${{ secrets.VPN_HOST }}
+          username: ${{ secrets.VPN_USER }} # Ensure you have this secret set in GitHub
+          key: ${{ secrets.VPN_KEY }} # Ensure you have this secret set in GitHub
+          script: |
+            cd /var/www/backend
+            pm2 stop api-v1
+            git pull origin main
+            npm install
+            pm2 start api-v1
+            sudo systemctl restart nginx

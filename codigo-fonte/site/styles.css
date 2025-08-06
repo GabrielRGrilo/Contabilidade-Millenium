@@ -1,0 +1,125 @@
+:root {
+  /* -------------------------ESPAÇAMENTO--------------------------------*/
+  --padding-padrao: 1rem;
+  --margem-padrao: 1.25rem;
+
+  /* -------------------------BOTÃO PADRÃO--------------------------------*/
+  --botao-fundo: var(--cor-azul-logomarca);
+  --botao-texto: var(--cor-branca);
+  --botao-hover: var(--cor-azul-escuro);
+  --botao-borda: var(--cor-azul-escuro);
+  --botao-padding: 0.75rem 1.5rem;
+  --botao-borda-arredondada: 0.5rem;
+
+  /* -------------------------LINK PADRÃO--------------------------------*/
+  --link-cor: var(--cor-azul-logomarca);
+  --link-hover: var(--cor-azul-escuro);
+  --link-visitado: var(--cor-cinza-medio);
+  --link-fonte: var(--fonte-padrao);
+  --link-texto-decoracao: none;
+  --link-peso: 500;
+
+  /* -------------------------ÍCONES--------------------------------*/
+  --icone-editar: #28a745;
+  --icone-lixeira: #dc3545;
+  --icone-visualizar: #5a9fde;
+
+  /* -------------------------CORES--------------------------------*/
+  /* Cores da logo */
+  --cor-preta: #000000;
+  --cor-branca: #ffffff;
+  --cor-azul-logomarca: #3174bb;
+  --cor-cinza-logomarca: #808591;
+
+  /* Tons de Cinza */
+  --cor-cinza-claro: #d3d3d3;
+  --cor-cinza-medio: #a0a0a0;
+  --cor-cinza-escuro: #4a4a4a;
+
+  /* Variações do Azul */
+  --cor-azul-claro: #5a9fde; /* Azul mais claro para hover/destaques */
+  --cor-azul-escuro: #1b4f8c; /* Azul mais escuro para contrastes */
+
+  /* Cores de Feedback */
+  --cor-sucesso: #28a745;
+  --cor-aviso: #ffc107;
+  --cor-erro: #dc3545;
+
+  /* -------------------------TIPOGRAFIA--------------------------------*/
+  /* Fontes */
+  --fonte-padrao: "Arial", sans-serif;
+  --fonte-titulo: "Poppins", sans-serif;
+
+  /* Tamanhos */
+  --tamanho-texto-padrao: 1rem;
+
+  /* Para titulos, usar tags:
+
+    <h1> Meu Título Principal </h1>
+    <h2> Meu Subtítulo </h2>
+    <h3> Seção Importante </h3>
+    <h4> Detalhes Menores </h4> */
+
+/* -------------------------EXEMPLOS DE USO--------------------------------*/
+/* Exemplo de aplicação de cores */
+body {
+    background-color: var(--cor-branca);
+    color: var(--cor-cinza-escuro);
+  }
+  
+  /* Exemplo de botão usando variáveis */
+  button {
+    background-color: var(--botao-fundo);
+    color: var(--botao-texto);
+    padding: var(--botao-padding);
+    border-radius: var(--botao-borda-arredondada);
+    border: 2px solid var(--botao-borda);
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: var(--botao-hover);
+  }
+  
+  /* Exemplo de link com variáveis */
+  a {
+    color: var(--link-cor);
+    font-family: var(--link-fonte);
+    text-decoration: var(--link-texto-decoracao);
+    font-weight: var(--link-peso);
+  }
+  
+  a:hover {
+    color: var(--link-hover);
+  }
+  
+  a:visited {
+    color: var(--link-visitado);
+  }
+  
+  /* Exemplo de ícones */
+  .icon-editar {
+    color: var(--icone-editar);
+  }
+  
+  .icon-lixeira {
+    color: var(--icone-lixeira);
+  }
+  
+  .icon-visualizar {
+    color: var(--icone-visualizar);
+  }
+  
+  /* Exemplo de tipografia */  
+  p {
+    font-family: var(--fonte-padrao);
+    font-size: var(--tamanho-texto-padrao);
+  }
+  
+  /* Exemplo de espaçamento */
+  .container {
+    padding: var(--padding-padrao);
+    margin: var(--margem-padrao);
+  }
+  
+}

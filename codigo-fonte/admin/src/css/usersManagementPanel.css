@@ -1,0 +1,104 @@
+.client-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.client-panel-header h2 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-cinza-escuro);
+  margin: 0;
+}
+
+.add-button {
+  background-color: var(--botao-fundo);
+  color: var(--botao-texto);
+  padding: var(--botao-padding);
+  margin: 0;
+  border-radius: 2rem;
+  border: 0.1rem solid var(--botao-borda);
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #007bff;
+}
+
+.add-button:hover {
+  background-color: var(--botao-hover);
+}
+
+.search-field {
+  position: relative;
+  width: 70%;
+  margin-top: 2rem;
+}
+
+.search-field input {
+  width: 100%;
+  padding: var(--botao-padding);
+  padding-left: 2.5rem;
+  border: 0.1rem solid var(--cor-cinza-borda);
+  border-radius: 22px;
+  font-family: var(--fonte-padrao);
+}
+
+.search-icon {
+  position: absolute;
+  top: 50%;
+  left: 1rem;
+  transform: translateY(-50%);
+  color: var(--cor-cinza-medio);
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.client-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: var(--margem-padrao);
+  background-color: var(--cor-cinza-bg-table);
+}
+
+.client-table th,
+.client-table td {
+  padding: 0.75rem;
+  text-align: left;
+}
+
+.client-table th {
+  background-color: var(--cor-cinza-bg-table);
+  font-family: var(--fonte-titulo);
+}
+
+.client-table tbody tr:nth-child(even) {
+  background-color: var(--cor-cinza-bg-table);
+}
+
+.client-table tbody tr:hover {
+  background-color: var(--cor-branca);
+}
+
+.action-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: transparent;
+  stroke: var(--cor-cinza-escuro);
+  cursor: pointer;
+  transition: stroke 0.3s ease;
+}
+
+.action-icon:hover {
+  stroke: var(--cor-azul-logomarca);
+}
+
+.actions {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.no-client {
+  text-align: center;
+  padding: 1rem;
+  font-style: italic;
+  color: var(--cor-cinza-medio);
+}

@@ -1,0 +1,21 @@
+:root {
+    --cor-cinza-escuro: #333;
+    --cor-cinza-medio: #777;
+    --cor-cinza-borda: #ccc;
+    --cor-cinza-bg-table: #f7f7f7;
+    --cor-azul-logomarca: #2D9CDB;
+    --cor-branca: #ffffff;
+  
+    --botao-fundo: #2D9CDB;
+    --botao-hover: #1B7CB3;
+    --botao-texto: #fff;
+    --botao-padding: 0.5rem 1rem;
+    --botao-borda: #1B7CB3;
+    --botao-borda-arredondada: 0.5rem;
+  
+    --fonte-titulo: 'Roboto', sans-serif;
+    --fonte-padrao: 'Arial', sans-serif;
+  
+    --margem-padrao: 2rem;
+  }
+  

@@ -1,0 +1,26 @@
+message: Please cite this software using these metadata.
+title: Millenium Contabilidade
+authors:
+  - family-names: Henrique Matias Ferreira
+    given-names: Douglas
+  - family-names: Russo Grilo
+    given-names: Gabriel
+  - family-names: Aparecida Couto Ferraz
+    given-names: Irene
+  - family-names: de Pereira Binda
+    given-names: Marco
+  - family-names: Fernandes Silva
+    given-names: Talita
+  - family-names: Henrique Oliveira Souza
+    given-names: Tiago
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Lúcia da Silva
+    given-names: Soraia
+keywords:
+  - site
+  - contabilidade
+  - gestão de documentos
+repository-code: https://github.com/ICEI-PUC-Minas-PMV-ADS/pmv-ads-2025-1-e5-proj-empext-t2-millenium
+version: 1.0.0
+date-released: 2025-06-22
